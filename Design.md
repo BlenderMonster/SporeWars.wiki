@@ -8,7 +8,7 @@ Phase 1: add spore slingshots at available space inside the walls
 
 Phase 2: fire spores at enemy terrain to destroy the enemies' walls
 
-Phase 3: build a closed area covered by walls (without gaps) around a core (the existing walls might e destroyed by the enemy. To build walls different wall tiles are available. The type is random. The tiles can be moved and turned before placing them.
+Phase 3: build a closed area covered by walls (without gaps) around a core (the existing walls might be destroyed by the enemy. To build walls different wall tiles are available. The type is random. The tiles can be moved and turned before placing them.
 
 If no core could be surrounded the game is lost. 
 The surviving party wins.
