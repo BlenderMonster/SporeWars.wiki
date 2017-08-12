@@ -18,9 +18,13 @@ Cinematic: A bacteria with lots of eyes looks around an sees another field, with
 
 Player's phase 1 begins.
 
+# Extro after loosing
+
+A bacteria dies on no air.
+
 # Extro after winning
 
-a giant finger comes down onto the field and crushes everything an the field. The camera zooms away and shows the field is a button on a phone (the easter-egg).
+A giant finger comes down onto the field and crushes everything an the field. The camera zooms away and shows the field is A button on a phone (the easter-egg).
 
 # Gameplay
 ## Startup
